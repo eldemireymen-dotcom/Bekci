@@ -1,0 +1,18 @@
+name: Bekci
+version: '1.0.0'
+main: tr.bekci.Bekci
+api-version: '26.2'
+description: Türkçe hile koruması
+commands:
+  bekci:
+    description: Bekçi hile koruması
+    aliases: [bk]
+    usage: "/bekci <durum|uyari|sifirla|yenile>"
+    permission: bekci.yonet
+permissions:
+  bekci.yonet:
+    description: Komutları kullanır ve uyarıları görür
+    default: op
+  bekci.muaf:
+    description: Hiçbir kontrole takılmaz
+    default: false

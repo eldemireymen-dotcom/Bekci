@@ -1,0 +1,40 @@
+# Sunucu kurucusunun oyun içi adı (büyük/küçük harf önemsiz)
+kurucular:
+  - "BuraYaOyunAdiniYaz"
+
+# Operatörler de uyarı görsün mü?
+yetkililere-de-gonder: true
+
+# true yapılırsa uçma/hız hilesinde oyuncu eski yerine çekilir.
+# Önce false ile birkaç gün deneyin.
+geri-cek: false
+
+# Aynı oyuncu + aynı hile için iki uyarı arası en az kaç saniye
+uyari-bekleme-saniye: 10
+
+# Sunucu kasarken hareket kontrolleri durur
+en-dusuk-tps: 18.0
+en-yuksek-ping: 400
+
+# aktif: açık/kapalı   esik: kaç ihlalden sonra uyarı gelsin
+kontroller:
+  ucma:          { aktif: true, esik: 3 }
+  hiz:           { aktif: true, esik: 3 }
+  suda-yurume:   { aktif: true, esik: 2 }
+  dusme-hasari:  { aktif: true, esik: 2 }
+  uzun-erisim:   { aktif: true, esik: 4 }
+  killaura:      { aktif: true, esik: 4 }
+  otomatik-tik:  { aktif: true, esik: 3 }
+  hizli-kirma:   { aktif: true, esik: 4 }
+  nuker:         { aktif: true, esik: 2 }
+  hizli-koyma:   { aktif: true, esik: 3 }
+  scaffold:      { aktif: true, esik: 6 }
+  xray:          { aktif: true, esik: 1 }
+
+limitler:
+  hiz-blok-saniye: 9.0
+  erisim-tolerans: 0.8
+  saniyede-vurus: 18
+  saniyede-kirma: 12
+  saniyede-koyma: 14
+  xray-10dk-damar: 8

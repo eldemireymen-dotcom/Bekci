@@ -1,0 +1,26 @@
+BEKÇİ - Paper 26.2 hile koruması
+
+A) Bilgisayarda derleme
+   1. JDK 25 ve Gradle 9.1 veya üstünü kur.
+   2. Bu klasörde terminal aç:  gradle build
+   3. build/libs/Bekci-1.0.0.jar dosyasını sunucunun plugins klasörüne at.
+
+B) Program kurmadan (GitHub)
+   1. GitHub'da yeni bir depo aç, bu klasörün içindekileri yükle
+      (.github klasörü dahil).
+   2. Actions sekmesi > Derle > Run workflow.
+   3. Bitince alttaki "Bekci" dosyasını indir, içindeki jar'ı plugins klasörüne at.
+
+Kurulumdan sonra
+   - plugins/Bekci/config.yml içinde "kurucular" kısmına oyun adını yaz.
+   - /bekci yenile
+   - Test: creative'de olmayan bir hesapla dene (creative muaftır).
+
+Komutlar
+   /bekci durum <oyuncu>    ihlal puanları
+   /bekci sifirla <oyuncu>  puanları sil
+   /bekci uyari             uyarıları aç/kapat
+   /bekci yenile            ayarları yeniden yükle
+
+X-ray için ayrıca Paper'ın kendi korumasını aç:
+   config/paper-world-defaults.yml > anticheat > anti-xray > enabled: true
